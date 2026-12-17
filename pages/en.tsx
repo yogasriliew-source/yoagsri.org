@@ -1,3 +1,4 @@
+import { TeachingAlbum, FeaturedPosts } from "../components/Teaching";
 import LifeDynamics from "../components/LifeDynamics";
 import Head from "next/head";
 import React, { useState } from "react";
@@ -552,15 +553,9 @@ export default function Home() {
             <p>I’m also a certified Life Dynamics facilitator. I offer <a href="#life-dynamics"><strong>one-to-one sessions</strong></a> to explore patterns in relationships and everyday choices.</p>
             <div className="about-tags"><span>Malaysia based</span><span>Classical Hatha Yoga</span><span>Chinese · English · Cantonese</span></div>
           </div>
-          <div className="story-portrait">
-            <div className="about-image"><img src="/images/yogasri-story-main.webp" loading="lazy" decoding="async" width="900" height="1125" alt="Yoga Sri smiling in a relaxed, everyday moment" /></div>
-            <div className="story-photo-strip" aria-label="Moments from Yoga Sri's everyday life">
-              <img src="/images/yogasri-story-life-01.webp" loading="lazy" decoding="async" width="660" height="825" alt="Yoga Sri sitting comfortably and smiling" />
-              <img src="/images/yogasri-story-life-02.webp" loading="lazy" decoding="async" width="660" height="825" alt="Yoga Sri in a light-hearted, relaxed pose" />
-            </div>
-            <p className="story-caption">BEYOND THE MAT · ROOTED IN PRACTICE, OPEN TO LIFE</p>
-          </div>
+          <TeachingAlbum lang="en" />
         </section>
+        <FeaturedPosts lang="en" />
         <LifeDynamics lang="en" />
         <section className="booking-section section-pad" id="booking">
           <div className="shell booking-inner"><div><div className="eyebrow">05 / TAKE THE NEXT STEP</div><h2>Ready to begin<br/><em>your own practice?</em></h2><p>Tell us which course interests you. We will reply on WhatsApp with available classes, locations and registration steps.</p></div><div className="booking-card"><div className="booking-label">HOW IT WORKS</div><ol><li><span>01</span>Choose a course or pathway</li><li><span>02</span>Confirm classes and suitability on WhatsApp</li><li><span>03</span>Confirm your place and register</li></ol><a className="btn btn-cream" href={whatsapp(selectedPath.title)} target="_blank" rel="noreferrer"><MessageCircle size={19}/> Ask About My Course <ArrowUpRight size={18}/></a><small>Your selected pathway will be included in the message. You will not be asked to share health information publicly on the website.</small></div></div>

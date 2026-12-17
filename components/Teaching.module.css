@@ -1,0 +1,32 @@
+.album button{border:0;padding:0;background:none;color:inherit;display:grid;place-items:center}
+.heading,.controls,.inner,.links a{display:flex;align-items:center;justify-content:space-between}
+.heading{margin-bottom:16px;gap:8px}
+.heading strong{font:500 25px/1.25 var(--serif)}
+.heading small{color:var(--muted);font-size:12px}
+.album .cover{width:100%;position:relative;overflow:hidden;background:var(--cream)}
+.cover img,.grid img{aspect-ratio:3/2;object-fit:cover}
+.cover img,.viewer img{touch-action:pan-y pinch-zoom}
+.cover span,.album .close{position:absolute;right:12px;top:12px;display:grid;place-items:center;border-radius:50%;background:var(--paper);color:var(--green);width:40px;height:40px}
+.controls{margin:9px 0;gap:6px;text-align:center;font-size:13px;line-height:1.6}
+.controls button{width:44px;height:44px;flex:none;border:1px solid var(--line);border-radius:50%}
+.controls button:hover,.links a:hover{background:var(--green);color:white}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.grid button{opacity:.76}
+.grid button[aria-pressed=true],.grid button:hover{opacity:1;outline:2px solid var(--green);outline-offset:2px}
+.viewer{width:min(96vw,1200px);max-width:none;max-height:96vh;max-height:96dvh;padding:0;background:#16261e;border:0;color:white}
+.viewer::backdrop{background:#0d1712e8}
+.viewer img{object-fit:contain;height:calc(94vh - 90px);height:calc(94dvh - 90px)}
+.viewer .controls{margin:10px 12px}
+
+.posts{background:var(--cream);border-block:1px solid var(--line)}
+.inner{padding-block:42px;gap:32px;flex-wrap:wrap}
+.inner h2{font-size:clamp(25px,3vw,36px);margin:0}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;flex:1 1 510px}
+.links a{min-height:58px;gap:10px;padding:8px;border-bottom:1px solid #c9c6b6;font-size:15px}
+.links span{font:italic 18px var(--serif);color:#903f33}
+.links a:hover span{color:inherit}
+.links svg{margin-left:auto}
+@media(max-width:650px){.inner{padding-block:32px;gap:12px}.links{gap:0 10px}.links a{font-size:13px;gap:5px;padding:6px 2px}.heading strong{font-size:22px}.controls{font-size:12px}}
+@media(max-width:365px){.links{grid-template-columns:1fr}}
+.album{min-width:0}
+@media(max-width:650px){.album{grid-row:1}}

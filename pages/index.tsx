@@ -1,3 +1,4 @@
+import { TeachingAlbum, FeaturedPosts } from "../components/Teaching";
 import LifeDynamics from "../components/LifeDynamics";
 import Head from "next/head";
 import React, { useState } from "react";
@@ -555,15 +556,9 @@ export default function Home() {
             <p>我也取得了人生動力個人動力師認證。作為人生動力導師，我透過<a href="#life-dynamics"><strong>一對一個案引導</strong></a>，陪你探索關係與生活中反覆出現的課題。</p>
             <div className="about-tags"><span>Malaysia based</span><span>Classical Hatha Yoga</span><span>Chinese · English · Cantonese</span></div>
           </div>
-          <div className="story-portrait">
-            <div className="about-image"><img src="/images/yogasri-story-main.webp" loading="lazy" decoding="async" width="900" height="1125" alt="Yoga Sri 在日常生活中自在微笑的照片" /></div>
-            <div className="story-photo-strip" aria-label="Yoga Sri 的生活影像">
-              <img src="/images/yogasri-story-life-01.webp" loading="lazy" decoding="async" width="660" height="825" alt="Yoga Sri 抱膝而坐，露出自然笑容" />
-              <img src="/images/yogasri-story-life-02.webp" loading="lazy" decoding="async" width="660" height="825" alt="Yoga Sri 輕鬆自在的生活姿態" />
-            </div>
-            <p className="story-caption">練習不只在瑜伽墊上 · ROOTED IN PRACTICE, OPEN TO LIFE</p>
-          </div>
+          <TeachingAlbum lang="zh" />
         </section>
+        <FeaturedPosts lang="zh" />
         <LifeDynamics lang="zh" />
         <section className="booking-section section-pad" id="booking">
           <div className="shell booking-inner"><div><div className="eyebrow">05 / TAKE THE NEXT STEP</div><h2>准备好开始<br/><em>属于你的练习了吗？</em></h2><p>无需先填写复杂表单。告诉我们你感兴趣的课程，我们会通过 WhatsApp 回复可安排的班次、地点与报名步骤。</p></div><div className="booking-card"><div className="booking-label">报名流程 / HOW IT WORKS</div><ol><li><span>01</span>选择课程或学习方向</li><li><span>02</span>WhatsApp 确认班次与适合度</li><li><span>03</span>确认名额并完成报名</li></ol><a className="btn btn-cream" href={whatsapp(selectedPath.title)} target="_blank" rel="noreferrer"><MessageCircle size={19}/> WhatsApp 咨询我的课程 <ArrowUpRight size={18}/></a><small>将自动带入你当前选择的学习方向；不会要求在网页公开填写健康资料。</small></div></div>
