@@ -459,6 +459,12 @@ export default function Home() {
             <div className="wisdom-pair">
               <div><span>YOGA</span><h3>Classical Hatha Yoga</h3><p>Explore coordination and steadiness through the body, breath, attention and inner experience.</p></div>
               <div><span>AYURVEDA</span><h3>Ayurveda</h3><p>Explore a way of living suited to you through the five elements, personal constitution, food, routine and seasonal changes.</p></div>
+              <div style={{gridColumn:"1 / -1"}}>
+                <span>LIFE DYNAMICS</span>
+                <h3>Life Dynamics Therapy</h3>
+                <p>What makes you keep going when you want to pause? In a one-to-one session, we start with a moment from your life and draw on 15 themes to explore recurring patterns in your relationships and daily choices.</p>
+                <a className="text-link" style={{marginTop:16}} href="#life-dynamics">Explore individual sessions and booking <ArrowRight size={17}/></a>
+              </div>
             </div>
             <p className="philosophy-closing">With Yoga Sri, discover practical ways to bring ancient wisdom into modern life and reconnect with your natural vitality.</p>
             <a className="text-link" href="#find">Find Your Starting Point <ArrowRight size={17}/></a>

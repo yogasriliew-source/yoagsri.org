@@ -30,7 +30,7 @@
 .note p{font-size:16px;line-height:1.85;color:#edeae1;margin-bottom:24px}
 .read{display:inline-flex;align-items:center;gap:18px;background:var(--paper);color:var(--green);padding:14px 22px;border-radius:30px;font-size:16px;font-weight:600}
 .read:hover{background:#f0d7b7}
-.links{justify-content:flex-start;gap:8px;margin-top:22px}
+.links{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-start;gap:8px;margin-top:22px}
 .links span{font-size:14px;margin-right:6px}
 .links a{display:grid;place-items:center;width:44px;height:44px;border:1px solid #ffffff66;border-radius:50%;font-size:15px}
 .links a:hover{color:var(--green);background:var(--paper)}

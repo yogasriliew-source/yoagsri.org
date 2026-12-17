@@ -462,6 +462,12 @@ export default function Home() {
             <div className="wisdom-pair">
               <div><span>YOGA</span><h3>古典哈他瑜伽</h3><p>从身体、呼吸、专注与内在体验出发，探索身心的协调与稳定。</p></div>
               <div><span>AYURVEDA</span><h3>阿育吠陀</h3><p>从五大元素、个人体质、饮食、作息与季节变化出发，探索符合自身需要的生活方式。</p></div>
+              <div style={{gridColumn:"1 / -1"}}>
+                <span>LIFE DYNAMICS</span>
+                <h3>人生动力疗法</h3>
+                <p>明明想停下来，为什么又勉强自己继续？在一对一谈话中，从最近一次这样的经历谈起，看看相同的习惯如何影响你的关系与选择。</p>
+                <a className="text-link" style={{marginTop:16}} href="#life-dynamics">了解一对一个案与预约 <ArrowRight size={17}/></a>
+              </div>
             </div>
             <p className="philosophy-closing">与 Yoga Sri 一起，从古老智慧中寻找适合现代生活的实践方式，重新唤醒生命原有的活力。</p>
             <a className="text-link" href="#find">选择你的学习起点 <ArrowRight size={17}/></a>
