@@ -3,7 +3,7 @@ import { ArrowUpRight, ChevronLeft, ChevronRight, Maximize2, X } from "lucide-re
 import styles from "./Teaching.module.css";
 
 type Language = { lang: "zh" | "en" };
-const photos = [["tatami","榻榻米教室裡的練習","Practice in a tatami studio"],["garden","樹蔭下的靜坐","Meditation in the shade"],["hall","團體課上的坐姿練習","Seated practice in the hall"],["stretch","小班裡的伸展練習","Stretching in a small group"],["window","窗前靜坐","A quiet moment by the window"],["floor","跟著示範，躺下練習","Following a floor exercise"]];
+const photos = [["moments","從草地到教室，教學片段","From the lawn to the studio"],["courtyard","庭院裡的靜坐","A quiet moment in the courtyard"],["online","各自在家，一起練習","Practising together from home"],["workshop","小班課堂上的講解","Teaching a small group"],["listening","坐下來，聽學員分享","Listening to students"],["group","一起回到瑜伽墊上","Back on the mat together"]];
 const links = [
   "https://www.facebook.com/share/19zcUQuusp/?mibextid=wwXIfr",
   "https://www.facebook.com/share/1528u81R8jN/?mibextid=wwXIfr",
@@ -63,13 +63,24 @@ export function TeachingAlbum({lang}:Language) {
 
 export function FeaturedPosts({lang}:Language) {
   const zh = lang==="zh";
+  const [pick,setPick] = useState(0);
+  React.useEffect(()=>setPick(Math.floor(Math.random()*links.length)),[]);
   return <section className={styles.posts} id="facebook" aria-labelledby="featured-posts">
     <div className={"shell "+styles.inner}>
-      <h2 id="featured-posts">{zh?"Facebook 重點推薦":"Facebook highlights"}</h2>
-      <div className={styles.links}>
-        {links.map((url,i)=><a key={url} href={url} target="_blank" rel="noopener noreferrer">
-          <span>{number(i+1)}</span>{zh?"精選貼文":"Featured post"}<ArrowUpRight size={19}/>
-        </a>)}
+      <img src="/images/yoga-sri-portrait.jpeg" className={styles.portrait} loading="lazy" alt="" />
+      <div className={styles.note}>
+        <small>YOGA SRI　/　FACEBOOK</small>
+        <h2 id="featured-posts">{zh?<>忙了一整天，<br/>哪一刻是留給自己的？</>:<>In a day this full,<br/>which moment was yours?</>}</h2>
+        <p>{zh?"瑜伽墊捲起來以後，練習還在繼續。也許是吃飯時放下手機，也許是答應別人之前，先聽聽自己。":"Practice continues after you roll up the mat. It might mean putting down your phone at lunch, or pausing before you say yes."}</p>
+        <a className={styles.read} href={links[pick]} target="_blank" rel="noopener noreferrer"
+          onClick={()=>setPick(i=>(i+1+Math.floor(Math.random()*(links.length-1)))%links.length)}>
+          {zh?"在 Facebook 抽一篇來讀":"Surprise me on Facebook"}<ArrowUpRight size={19}/>
+        </a>
+        <div className={styles.links}>
+          <span>{zh?"直接選讀":"Choose a post"}</span>
+          {links.map((url,i)=><a key={url} href={url} target="_blank" rel="noopener noreferrer"
+            aria-label={(zh?"在 Facebook 閱讀第 "+(i+1)+" 篇":"Read Facebook post "+(i+1))}>{number(i+1)}</a>)}
+        </div>
       </div>
     </div>
   </section>;
