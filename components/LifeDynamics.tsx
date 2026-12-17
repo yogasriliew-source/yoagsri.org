@@ -26,8 +26,11 @@ export default function LifeDynamics({lang}: {lang: "zh" | "en"}) {
         <div>
           <div className="eyebrow">{zh ? "LIFE DYNAMICS  /  一對一個案" : "ONE-TO-ONE SESSIONS"}</div>
           <h2 id="life-title">{zh ? "人生動力" : "Life Dynamics"}</h2>
-          <p className="ld-question">{zh ? "明明想說「不」，為什麼最後又答應了？" : "Why do I keep saying yes when I want to say no?"}</p>
-          <p>{zh ? "人生動力透過 15 個生命課題，陪你看見自己在家庭、親密關係與生活中反覆出現的模式。你不需要先選好課題，帶著一件最近放在心上的事來，就可以開始。" : "Life Dynamics uses 15 themes to explore patterns in family life, relationships and everyday choices. You don’t need to pick a theme in advance. Bring one situation that’s been on your mind."}</p>
+          <p className="ld-question">{zh ? "卡住的，也許不是身體。" : "Feeling stuck may go beyond the body."}</p>
+          <p>{zh ? "有些同學練了好幾年瑜伽，身體的某個部位還是特別僵硬、使不上力，甚至會痛。明明已經很努力了，卻總覺得自己在原地踏步，有時還練到受傷。" : "Some students practise yoga for years and still feel stiff, weak or sore in the same spot. Despite all that effort, they feel stuck. Some even get hurt along the way."}</p>
+          <p>{zh ? "當身體已經不舒服了，你心裡會不會有個聲音說：「再撐一下就好」？" : "When a pose feels uncomfortable, do you hear a little voice saying, “Just hold on a little longer”?"}</p>
+          <p>{zh ? "走下瑜伽墊，工作已經忙不完了，家人一開口，你還是說「好，我來」。那句「再撐一下」，你是不是也常常對自己說？" : "Off the mat, your work is piling up and someone in your family asks for help. “I’ll do it,” you say. How often do you ask yourself to hold on a little longer?"}</p>
+          <p>{zh ? "人生動力透過 15 個生命課題，陪你看見這些反覆出現的習慣。在一對一個案裡，我們可以從最近一次你想停下來，卻又勉強自己的經驗談起。" : "Life Dynamics offers 15 themes for exploring recurring patterns. In a one-to-one session, we can start with the last time you wanted to pause but pushed yourself to keep going."}</p>
           <details>
             <summary>{zh ? "探索人生的 15 大課題" : "Explore the 15 life themes"}<ChevronDown size={18} aria-hidden="true"/></summary>
             <ol>{themes[lang].map(item => <li key={item}>{item}</li>)}</ol>
@@ -54,6 +57,7 @@ export default function LifeDynamics({lang}: {lang: "zh" | "en"}) {
         .ld-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(26px,6vw,90px);align-items:start}
         h2{font:500 clamp(40px,5vw,66px)/1.22 var(--serif);margin:18px 0 26px}
         p,dd,li{font:400 16px/1.8 var(--sans);color:#48594d;margin:0}
+        p + p{margin-top:14px}
         .ld-question,h3{font:500 clamp(23px,2vw,30px)/1.5 var(--serif);margin:0 0 12px;color:var(--green)}
         details{border-block:1px solid #cccabb;margin-top:28px;padding:0 0 2px}
         summary,a,a span{display:flex;align-items:center;justify-content:space-between;gap:6px}
