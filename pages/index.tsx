@@ -445,9 +445,8 @@ export default function Home() {
             <div className="hero-proof"><span>2017 教师训练</span><i/><span>1750+ 小时系统学习</span><i/><span>中文 · English · 粤语</span></div>
           </div>
           <div className="hero-visual">
-            <div className="hero-photo"><img src="/images/yoga-sri-portrait.jpeg" alt="Yoga Sri 的个人照片" fetchPriority="high" /></div>
+            <div className="hero-photo"><img src="/images/yoga-sri-smile.webp" alt="Yoga Sri 微笑坐在沙發上。找回，自己最喜歡的樣子。" fetchPriority="high" /></div>
             <div className="hero-stamp"><Kolam /><small>ROOTED IN PRACTICE<br/>OPEN TO LIFE</small></div>
-            <div className="hero-caption">YOGA SRI <span>·</span> CLASSICAL HATHA YOGA</div>
           </div>
         </section>
         <div className="ribbon"><div className="shell ribbon-inner"><span>土 EARTH</span><span>水 WATER</span><span>火 FIRE</span><span>风 AIR</span><span>空 SPACE</span></div></div>

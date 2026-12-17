@@ -442,9 +442,8 @@ export default function Home() {
             <div className="hero-proof"><span>Teacher training in 2017</span><i/><span>1,750+ hours of training</span><i/><span>Chinese · English · Cantonese</span></div>
           </div>
           <div className="hero-visual">
-            <div className="hero-photo"><img src="/images/yoga-sri-portrait.jpeg" alt="Portrait of Yoga Sri" fetchPriority="high" /></div>
+            <div className="hero-photo"><img src="/images/yoga-sri-smile.webp" alt="Yoga Sri smiling on a sofa. Rediscover the version of yourself you love most." fetchPriority="high" /></div>
             <div className="hero-stamp"><Kolam /><small>ROOTED IN PRACTICE<br/>OPEN TO LIFE</small></div>
-            <div className="hero-caption">YOGA SRI <span>·</span> CLASSICAL HATHA YOGA</div>
           </div>
         </section>
         <div className="ribbon"><div className="shell ribbon-inner"><span>EARTH</span><span>WATER</span><span>FIRE</span><span>AIR</span><span>SPACE</span></div></div>
