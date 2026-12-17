@@ -24,8 +24,9 @@ export default function LifeDynamics({lang}: {lang: "zh" | "en"}) {
     <section id="life-dynamics" lang={zh ? "zh-Hant" : "en"} aria-labelledby="life-title">
       <div className="shell section-pad ld-grid">
         <div>
-          <div className="eyebrow">{zh ? "LIFE DYNAMICS  /  一對一個案" : "ONE-TO-ONE SESSIONS"}</div>
-          <h2 id="life-title">{zh ? "人生動力" : "Life Dynamics"}</h2>
+          <div className="eyebrow">{zh ? "LIFE DYNAMICS THERAPY  /  一對一個案" : "ONE-TO-ONE SESSIONS"}</div>
+          <h2 id="life-title">{zh ? "人生動力療法" : "Life Dynamics Therapy"}</h2>
+          <p className="ld-subtitle">{zh ? <>解除悲傷、憤怒、<wbr/>愚愛及恐懼的枷鎖。</> : "Breaking free from grief, anger, misguided love and fear."}</p>
           <p className="ld-question">{zh ? "卡住的，也許不是身體。" : "Feeling stuck may go beyond the body."}</p>
           <p>{zh ? "有些同學練了好幾年瑜伽，身體的某個部位還是特別僵硬、使不上力，甚至會痛。明明已經很努力了，卻總覺得自己在原地踏步，有時還練到受傷。" : "Some students practise yoga for years and still feel stiff, weak or sore in the same spot. Despite all that effort, they feel stuck. Some even get hurt along the way."}</p>
           <p>{zh ? "當身體已經不舒服了，你心裡會不會有個聲音說：「再撐一下就好」？" : "When a pose feels uncomfortable, do you hear a little voice saying, “Just hold on a little longer”?"}</p>
@@ -55,7 +56,9 @@ export default function LifeDynamics({lang}: {lang: "zh" | "en"}) {
       <style jsx>{`
         #life-dynamics{background:var(--cream);color:var(--green)}
         .ld-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(26px,6vw,90px);align-items:start}
-        h2{font:500 clamp(40px,5vw,66px)/1.22 var(--serif);margin:18px 0 26px}
+        h2{font:500 clamp(40px,5vw,66px)/1.22 var(--serif);margin:18px 0 10px;text-wrap:balance}
+        .ld-subtitle{font:500 clamp(20px,2vw,26px)/1.55 var(--serif);color:#874333;text-wrap:balance;margin:0 0 26px}
+        .ld-subtitle:lang(zh){word-break:keep-all;overflow-wrap:anywhere}
         p,dd,li{font:400 16px/1.8 var(--sans);color:#48594d;margin:0}
         p + p{margin-top:14px}
         .ld-question,h3{font:500 clamp(23px,2vw,30px)/1.5 var(--serif);margin:0 0 12px;color:var(--green)}
