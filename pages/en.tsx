@@ -1,3 +1,4 @@
+import LifeDynamics from "../components/LifeDynamics";
 import Head from "next/head";
 import React, { useState } from "react";
 import { ArrowRight, ArrowUpRight, Check, ChevronDown, Menu, MessageCircle, X } from "lucide-react";
@@ -403,7 +404,7 @@ export default function Home() {
     <>
       <Head>
         <title>Yoga Sri | Classical Hatha Yoga · Courses & Booking</title>
-        <meta name="description" content="Classical Hatha Yoga in Kuala Lumpur, Petaling Jaya and online, taught in English, Chinese and Cantonese. Explore courses and contact Yoga Sri on WhatsApp." />
+        <meta name="description" content="Classical Hatha Yoga in Kuala Lumpur, Petaling Jaya and online, taught in English, Chinese and Cantonese. Explore yoga courses and book one-to-one Life Dynamics sessions on WhatsApp." />
         <link rel="canonical" href="https://www.yogasri.org/en" />
         <link rel="alternate" hrefLang="zh-Hans" href="https://www.yogasri.org/" />
         <link rel="alternate" hrefLang="en" href="https://www.yogasri.org/en" />
@@ -418,6 +419,7 @@ export default function Home() {
             <a href="#find" onClick={() => setMenuOpen(false)}>Three Pathways</a>
             <a href="#philosophy" onClick={() => setMenuOpen(false)}>Yoga × Ayurveda</a>
             <a href="#about" onClick={() => setMenuOpen(false)}>Meet Yoga Sri</a>
+            <a href="#life-dynamics" onClick={() => setMenuOpen(false)}>Life Dynamics</a>
             <a href="#faq" onClick={() => setMenuOpen(false)}>FAQ</a>
             <a href={whatsapp()} className="nav-mobile-cta" target="_blank" rel="noreferrer">WhatsApp Enquiry</a>
           </nav>
@@ -548,6 +550,7 @@ export default function Home() {
             </details>
             <p className="story-closing"><strong>Begin where you are. Make a little space for health and ease.</strong></p>
             <a className="text-link" href="#find">Explore Courses for You <ArrowRight size={17} aria-hidden="true" /></a>
+            <p>I’m also a certified Life Dynamics facilitator. I offer <a href="#life-dynamics"><strong>one-to-one sessions</strong></a> to explore patterns in relationships and everyday choices.</p>
             <div className="about-tags"><span>Malaysia based</span><span>Classical Hatha Yoga</span><span>Chinese · English · Cantonese</span></div>
           </div>
           <div className="story-portrait">
@@ -559,6 +562,7 @@ export default function Home() {
             <p className="story-caption">BEYOND THE MAT · ROOTED IN PRACTICE, OPEN TO LIFE</p>
           </div>
         </section>
+        <LifeDynamics lang="en" />
         <section className="booking-section section-pad" id="booking">
           <div className="shell booking-inner"><div><div className="eyebrow">05 / TAKE THE NEXT STEP</div><h2>Ready to begin<br/><em>your own practice?</em></h2><p>Tell us which course interests you. We will reply on WhatsApp with available classes, locations and registration steps.</p></div><div className="booking-card"><div className="booking-label">HOW IT WORKS</div><ol><li><span>01</span>Choose a course or pathway</li><li><span>02</span>Confirm classes and suitability on WhatsApp</li><li><span>03</span>Confirm your place and register</li></ol><a className="btn btn-cream" href={whatsapp(selectedPath.title)} target="_blank" rel="noreferrer"><MessageCircle size={19}/> Ask About My Course <ArrowUpRight size={18}/></a><small>Your selected pathway will be included in the message. You will not be asked to share health information publicly on the website.</small></div></div>
         </section>
@@ -582,6 +586,7 @@ export default function Home() {
       </main>
       <footer className="site-footer"><div className="shell footer-grid"><div><div className="footer-logo"><Kolam/> <span>Yoga Sri</span></div><p>Classical practice for a more conscious life.</p></div><div><strong>Explore</strong><a href="#find">Three Pathways</a><a href="#featured">Courses</a><a href="#about">About Yoga Sri</a></div><div><strong>Connect</strong><a href={whatsapp()} target="_blank" rel="noreferrer">WhatsApp: +60 12-672 5549</a><span>Kuala Lumpur · Petaling Jaya · Online</span></div></div><div className="shell footer-bottom"><span>© 2026 Yoga Sri. All rights reserved.</span><span>Yoga and Ayurveda education does not replace medical advice.</span></div></footer>
       <style jsx global>{`
+        @media(min-width:901px) and (max-width:1190px){.header-inner .header-cta{display:none}.header-inner .main-nav{gap:12px}.header-inner{gap:10px}}
         .about-section.yoga-story{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:start}
         .yoga-story .about-copy{min-width:0}
         .yoga-story .about-copy p{font-size:18px;line-height:1.9}

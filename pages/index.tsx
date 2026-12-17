@@ -1,3 +1,4 @@
+import LifeDynamics from "../components/LifeDynamics";
 import Head from "next/head";
 import React, { useState } from "react";
 import { ArrowRight, ArrowUpRight, Check, ChevronDown, Menu, MessageCircle, X } from "lucide-react";
@@ -406,7 +407,7 @@ export default function Home() {
     <>
       <Head>
         <title>Yoga Sri | 古典哈他瑜伽 · 课程与预约</title>
-        <meta name="description" content="Yoga Sri 在吉隆坡、八打灵再也及线上提供中文、英文、粤语古典哈他瑜伽课程。选择适合自己的练习方向，了解课程并通过 WhatsApp 咨询报名。" />
+        <meta name="description" content="Yoga Sri 在吉隆坡、八打灵再也及线上提供中文、英文、粤语古典哈他瑜伽课程。了解瑜伽课程与人生动力一对一个案，通过 WhatsApp 咨询预约。" />
         <link rel="canonical" href="https://www.yogasri.org/" />
         <link rel="alternate" hrefLang="zh-Hans" href="https://www.yogasri.org/" />
         <link rel="alternate" hrefLang="en" href="https://www.yogasri.org/en" />
@@ -421,6 +422,7 @@ export default function Home() {
             <a href="#find" onClick={() => setMenuOpen(false)}>三大学习路径</a>
             <a href="#philosophy" onClick={() => setMenuOpen(false)}>瑜伽 × 阿育吠陀</a>
             <a href="#about" onClick={() => setMenuOpen(false)}>认识 Yoga Sri</a>
+            <a href="#life-dynamics" onClick={() => setMenuOpen(false)}>人生動力</a>
             <a href="#faq" onClick={() => setMenuOpen(false)}>常见问题</a>
             <a href={whatsapp()} className="nav-mobile-cta" target="_blank" rel="noreferrer">WhatsApp 咨询</a>
           </nav>
@@ -551,6 +553,7 @@ export default function Home() {
             </details>
             <p className="story-closing"><strong>從此刻的自己開始，為健康與自在，留一點空間。</strong></p>
             <a className="text-link" href="#find">探索適合你的課程 <ArrowRight size={17} aria-hidden="true" /></a>
+            <p>我也取得了人生動力個人動力師認證。作為人生動力導師，我透過<a href="#life-dynamics"><strong>一對一個案引導</strong></a>，陪你探索關係與生活中反覆出現的課題。</p>
             <div className="about-tags"><span>Malaysia based</span><span>Classical Hatha Yoga</span><span>Chinese · English · Cantonese</span></div>
           </div>
           <div className="story-portrait">
@@ -562,6 +565,7 @@ export default function Home() {
             <p className="story-caption">練習不只在瑜伽墊上 · ROOTED IN PRACTICE, OPEN TO LIFE</p>
           </div>
         </section>
+        <LifeDynamics lang="zh" />
         <section className="booking-section section-pad" id="booking">
           <div className="shell booking-inner"><div><div className="eyebrow">05 / TAKE THE NEXT STEP</div><h2>准备好开始<br/><em>属于你的练习了吗？</em></h2><p>无需先填写复杂表单。告诉我们你感兴趣的课程，我们会通过 WhatsApp 回复可安排的班次、地点与报名步骤。</p></div><div className="booking-card"><div className="booking-label">报名流程 / HOW IT WORKS</div><ol><li><span>01</span>选择课程或学习方向</li><li><span>02</span>WhatsApp 确认班次与适合度</li><li><span>03</span>确认名额并完成报名</li></ol><a className="btn btn-cream" href={whatsapp(selectedPath.title)} target="_blank" rel="noreferrer"><MessageCircle size={19}/> WhatsApp 咨询我的课程 <ArrowUpRight size={18}/></a><small>将自动带入你当前选择的学习方向；不会要求在网页公开填写健康资料。</small></div></div>
         </section>
@@ -585,6 +589,7 @@ export default function Home() {
       </main>
       <footer className="site-footer"><div className="shell footer-grid"><div><div className="footer-logo"><Kolam/> <span>Yoga Sri</span></div><p>Classical practice for a more conscious life.</p></div><div><strong>Explore</strong><a href="#find">三大学习路径</a><a href="#featured">课程资料</a><a href="#about">关于老师</a></div><div><strong>Connect</strong><a href={whatsapp()} target="_blank" rel="noreferrer">WhatsApp: +60 12-672 5549</a><span>Kuala Lumpur · Petaling Jaya · Online</span></div></div><div className="shell footer-bottom"><span>© 2026 Yoga Sri. All rights reserved.</span><span>瑜伽与阿育吠陀教育内容不替代医疗建议。</span></div></footer>
       <style jsx global>{`
+        @media(min-width:901px) and (max-width:1190px){.header-inner .header-cta{display:none}.header-inner .main-nav{gap:12px}.header-inner{gap:10px}}
         .about-section.yoga-story{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:start}
         .yoga-story .about-copy{min-width:0}
         .yoga-story .about-copy p{font-size:18px;line-height:1.9}
